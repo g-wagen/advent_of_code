@@ -2,7 +2,7 @@ puzzle_input = None
 from collections import defaultdict
 
 with open("d1i.txt", "r") as f:
-    puzzle_input = [int(_.replace("\n","")) for _ in f.readlines()]
+    puzzle_input = [int(_.replace("\n", "")) for _ in f.readlines()]
 
 counts = defaultdict(int)
 
